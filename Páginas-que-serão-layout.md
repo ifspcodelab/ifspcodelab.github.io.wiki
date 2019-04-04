@@ -5,12 +5,12 @@
 * Layout
 * detalhe-notícia
 * artigos-detalhe
-FEITO * membro-equipe
+* FEITO membro-equipe
 * projetox
 
 
 ## Conteúdo que virará coleção
 * notícias
 * projetos
-FEITO * membro-equipe
+* FEITO membro-equipe
 * artigos
