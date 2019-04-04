@@ -2,7 +2,7 @@
 
 
 ##  Páginas que serão layout
-* Layout
+* **FEITO **Layout
 * detalhe-notícia
 * artigos-detalhe
 * **FEITO** membro-equipe
