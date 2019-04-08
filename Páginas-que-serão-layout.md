@@ -3,14 +3,14 @@
 
 ##  Páginas que serão layout
 * **FEITO** Layout
-* detalhe-notícia
-* artigos-detalhe
+* **FEITO** detalhe-notícia
+* **FEITO** artigos-detalhe
 * **FEITO** membro-equipe
 * projetox
 
 
 ## Conteúdo que virará coleção
-* notícias
+* **FEITO** notícias
 * projetos
 * **FEITO** membro-equipe
-* artigos
+* **FEITO** artigos
